@@ -58,9 +58,8 @@ An iOS manga, manhwa and webtoon reader.
 <img src="https://skillicons.dev/icons?i=swift,apple,python,fastapi,nodejs,js,ts,kotlin,java,git,vscode&perline=11" alt="Skills">
 </p>
 
-### 📊 Stats
+### 📊 Activity
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=xgrons&show_icons=true&hide_border=true&theme=transparent&title_color=FF6B35&icon_color=FF6B35" height="165" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xgrons&layout=compact&hide_border=true&theme=transparent&title_color=FF6B35" height="165" alt="Top languages">
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=xgrons&hide_border=true&background=00000000&ring=FF6B35&fire=FF6B35&currStreakLabel=FF6B35&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E" alt="GitHub streak">
 </p>
